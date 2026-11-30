@@ -10,7 +10,7 @@ Read each milestone as **Revise → Learn → Test**. The Test prompt gives a wa
 | Background | [M06](#m06-complex-coherence) to [M12](#m12-the-calibration-task) | Ramsey controls, row norms, state copies, and the all-edge learning task |
 | Project | [M13](#m13-the-unconditioned-ramsey-mean) to [M18](#m18-two-uniform-readout-axes) | Exact signed recovery using either local basis choices or two global settings |
 | Project | [M19](#m19-a-common-measurement-record) to [M24](#m24-the-matching-shot-law) | Experimental resources, concentration, and the collective-readout converse |
-| Project | [M25](#m25-local-visibility-cancellation) to [M30](#m30-the-complete-calibration-argument) | Dephasing, controlled deviations, reproducibility, and synthesis |
+| Project | [M25](#m25-local-visibility-cancellation) to [M30](#m30-the-complete-calibration-argument) | Dephasing, controlled deviations, reproducibility, and calibrated gate synthesis |
 
 ## Background and preliminaries
 
@@ -491,7 +491,11 @@ Bring together the exact inverse from M15 or M18, the cost and converse from M19
 **Learn**  
 The row bound gives a stable duration for arbitrary coupling density. The two measurement routes extract edge signs from one duration by controlling the treatment of local fields. Independent shots attain the fixed-copy lower-bound order, with resources and noise conditions specified for each route.
 
+For a parallel gate layer, the output guarantee changes to global half-diamond error. A sign schedule transfers each coupling error to a gate-angle error. A first-order robust schedule makes the transfer quadratic and needs a longer gate duration.
+
 **Test**  
 For a register with global rotations and site-resolved outcomes, describe the full experiment, its output and resource counts, and the assumptions you would verify before interpreting its output as signed Ising couplings.
 
-[Scientific account](../science/README.md) · [Model](../science/model.md) · [Sample complexity](../science/sample-complexity.md) · [Noise and robustness](../science/noise.md)
+If the expected error of one matched coupling is $O(N^{-1/2})$ and its mean-square error is $O(N^{-1})$, how many shared shots suffice for each schedule when the pair error bounds are summed over $r$ gates?
+
+[Scientific account](../science/README.md) · [Model](../science/model.md) · [Sample complexity](../science/sample-complexity.md) · [Noise and robustness](../science/noise.md) · [Calibrated parallel ZZ gates](../science/calibrated-gates.md)

@@ -24,6 +24,12 @@ shots in the fixed-time product-input model. The lower bound allows collective m
 
 Each shot uses $O(n)$ local state preparations, pulses and readouts, and total native evolution time $t$. The global basis rotations act in parallel. Keeping the full coupling matrix costs $O(n^2)$ classical output entries. The guarantee assumes repeatable, pairwise diagonal dynamics and calibrated readout axes. The [noise account](science/noise.md) quantifies the consequences of specific departures from that model.
 
+## Program parallel ZZ gates
+
+The same fixed-time data can program independent angles on a matching of native Ising couplings. With [Quantum-Refocusing-Pulse-Cost](https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost), we relate the number of calibration shots to the time available for the gate layer. For fixed small target angles and fixed confidence, increasing the gate duration enough to cancel first-order calibration error changes the optimal shot count from order $r^2/\varepsilon^2$ to order $r/\varepsilon$ for $r$ pairs and global half-diamond tolerance $\varepsilon$.
+
+See the [calibrated-gate result](science/calibrated-gates.md) for the time regimes and how the shot count follows from the shared measurement record.
+
 ## Read and reproduce
 
 | Goal | Route |
