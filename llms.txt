@@ -1,0 +1,22 @@
+# Single-Time Ising Calibration
+
+> Recover signed couplings in a static pairwise Ising Hamiltonian at one fixed evolution duration using product preparation, local readout and an exact finite-time inverse.
+
+## Start here
+
+- [README](README.md): Scientific result, implementation, costs and navigation.
+- [Scientific account](science/README.md): Authoritative theorem and proof map.
+- [Learning map](learning/MILESTONES.md): One route through 30 project milestones.
+- [Educational anchor](learning/WATROUS_BRIDGE.md): Source sections, notation and the bridge to the scientific results.
+
+## Scientific routes
+
+- [Model and protocols](science/model.md): Input promise, local no-echo estimator, global echo and two uniform readout bases.
+- [Sample complexity](science/sample-complexity.md): Simultaneous finite-sample theorem, classical resource account and collective fixed-copy lower bound.
+- [Noise and controls](science/noise.md): Local complex visibility cancellation, matching local phase-damping penalty and perturbation bounds.
+- [Related work](references/RELATED_WORK.md): Inherited correlator formulas, the comparison with multi-time Ramsey calibration, and the relationship to other Hamiltonian-learning access models.
+- [Verification](verification/README.md): Dependencies, runnable command, expected finite checks and their scope.
+
+## Scope
+
+The target is the full signed pair-coupling matrix in maximum absolute error. Static local longitudinal fields are nuisance parameters. The row Euclidean-norm bound determines a positive usable time and ensures visibility for the ideal Ising model. The shot lower bound holds for copies prepared at that time, including collective readout. Longer durations, coherent replay, alternate quantum probes and model-class changes are outside that converse. Two global readout settings share one native evolution duration and still require individual outcome records. Exact local complex visibility cancellation applies to the no-echo local readout under the channel assumptions in the noise account.
