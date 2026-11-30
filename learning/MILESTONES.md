@@ -17,7 +17,7 @@ Read each milestone as **Revise → Learn → Test**. The Test prompt gives a wa
 ### M01 Signed Pauli observables
 
 **Question**  
-How do $X$, $Y$, and $Z$ give three different measurements with outcomes in $\{-1,+1\}$?
+How do $X$, $Y$, and $Z$ give three different measurements with outcomes −1 and +1?
 
 **Revise**  
 Identify the two computational-basis vectors and the meaning of an eigenvalue.

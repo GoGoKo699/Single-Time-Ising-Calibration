@@ -48,13 +48,13 @@ For the global-control route, insert a global $X$ between the two free intervals
 ```math
 A_\pm=\frac{X+Y\pm Z}{\sqrt3}.
 ```
-On this output $r_i=\sqrt3\,m_{+,i}$ is real, and expanding the products gives
+On this output $r_i=\sqrt{3}m_{+,i}$ is real, and expanding the products gives
 ```math
 \frac32(C_{+,ij}-C_{-,ij})
 =\langle Y_iZ_j+Z_iY_j\rangle
 =(r_i+r_j)\tan(2tJ_{ij}).
 ```
-In the two-qubit example both $r_i$ equal $\cos(1/2)$ and the scaled difference is $-2\sin(1/2)$. The same signed inverse follows. Measuring one uniform axis per shot still requires an outcome identified with each qubit. [Model and controls](../science/model.md)
+In the two-qubit example both $r_i$ equal $\cos(1/2)$ and the scaled difference is $-2\sin(1/2)$. The same signed inverse follows. Measuring one uniform axis per shot still requires an outcome identified with each qubit. Uniform $X$ readout by itself cannot distinguish $J_{12}$ from $-J_{12}$ on these two qubits, since $X_1$ changes the sign of $Z_1Z_2$ while preserving the preparation and both $X$ outcomes. [Model and controls](../science/model.md) · [Sign ambiguity](../science/model.md#sign-ambiguity-under-global-x-readout)
 
 ## From observable means to a coupling guarantee
 
