@@ -7,7 +7,7 @@ After the evolution, allow a fixed independent single-qubit channel on each site
 ```math
 \Phi_i^\dagger(Z_i)=Z_i,\qquad
 \Phi_i^\dagger(X_i+iY_i)=c_i(X_i+iY_i),\qquad
-0<v\le |c_i|\le1.
+0\lt v\le |c_i|\le1.
 ```
 
 A rotation about $Z$ and $Z$ dephasing give this model with complex $c_i$. The product-channel assumption and the unchanged $Z_j$ imply

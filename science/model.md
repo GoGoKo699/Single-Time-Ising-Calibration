@@ -5,10 +5,10 @@
 Let $`n\ge 2`$. A register evolves repeatedly under the same Hamiltonian
 
 ```math
-H=\sum_i h_i Z_i+\sum_{i<j}J_{ij}Z_iZ_j ,
+H=\sum_i h_i Z_i+\sum_{i\lt j}J_{ij}Z_iZ_j ,
 ```
 
-where $h_i,J_{ij}$ are real, $J_{ij}=J_{ji}$ and $J_{ii}=0$. The graph and signs are unknown. A supplied bound $`\sigma>0`$ satisfies $`\max_i(\sum_{j\ne i}J_{ij}^2)^{1/2}\le\sigma`$. The fields $h_i$ need no bound for the ideal circuits. If $`\sigma=0`$ is supplied, all pair coefficients are zero. The objective is the pair-coupling matrix in the calibrated $Z$ axes.
+where $h_i,J_{ij}$ are real, $J_{ij}=J_{ji}$ and $J_{ii}=0$. The graph and signs are unknown. A supplied bound $`\sigma\gt 0`$ satisfies $`\max_i(\sum_{j\ne i}J_{ij}^2)^{1/2}\le\sigma`$. The fields $h_i$ need no bound for the ideal circuits. If $`\sigma=0`$ is supplied, all pair coefficients are zero. The objective is the pair-coupling matrix in the calibrated $Z$ axes.
 
 Set $`t=(4\sigma)^{-1}`$ and prepare $`|+\rangle^{\otimes n}`$ for each shot. The device supplies the forward Ising evolution. Readout returns one outcome per site, and the rotation axes and outcome signs are trusted. The locally addressed circuit uses one uninterrupted interval of length $t$. The globally addressed circuit uses two half intervals and ideal global $X$ pulses. Both take fresh preparations and keep classical records. Each shot has a single final measurement and there is no quantum memory between shots.
 
@@ -32,11 +32,15 @@ s_{ij}=\langle (X_i+iY_i)Z_j\rangle\quad(i\ne j).
 The computational basis values are $`z_k\in\{+1,-1\}`$. Since $`X_i+iY_i=2|0\rangle_i\langle1|`$, the energy difference at a single flipped site contributes $`\exp(2it[h_i+\sum_{k\ne i}J_{ik}z_k])`$ to the expectation, averaged over the uniform $z_{-i}$. The extra factor in $s_{ij}$ is $z_j$. Averaging each sign gives
 
 ```math
-\begin{aligned}
-r_i &= e^{2ith_i}\prod_{k\ne i}\cos\theta_{ik},\\
-s_{ij} &= i e^{2ith_i}\sin\theta_{ij}\prod_{k\ne i,j}\cos\theta_{ik},\\
-\frac{s_{ij}}{r_i}&=i\tan\theta_{ij}.
-\end{aligned}
+r_i = e^{2ith_i}\prod_{k\ne i}\cos\theta_{ik}
+```
+
+```math
+s_{ij} = i e^{2ith_i}\sin\theta_{ij}\prod_{k\ne i,j}\cos\theta_{ik}
+```
+
+```math
+\frac{s_{ij}}{r_i}=i\tan\theta_{ij}.
 ```
 
 Thus $`J_{ij}=(2t)^{-1}\arctan\big(\mathrm{Im}(s_{ij}/r_i)\big)`$, with the principal real arctangent. The quotient removes the unknown local field and the other couplings in that row. The function $`\log\cos x+x^2`$ is even, vanishes at zero, and has nonnegative second derivative on $[-1/2,1/2]$. Consequently
@@ -58,7 +62,7 @@ Use $`R=X^{\otimes n}`$. In chronological order, evolve for $t/2$, apply $R$, ev
 ```math
 R e^{-itH/2}R e^{-itH/2}
 =e^{-itRHR/2}e^{-itH/2}
-=e^{-it\sum_{i<j}J_{ij}Z_iZ_j}.
+=e^{-it\sum_{i\lt j}J_{ij}Z_iZ_j}.
 ```
 
 The middle equality combines commuting diagonal generators. Conjugating by $R$ flips every one-body field and preserves every pair term. The final state is invariant under $R$, and its computational basis probabilities remain uniform. These properties give $`\langle Y_i\rangle=\langle Z_i\rangle=\langle X_iZ_j\rangle=\langle Z_iX_j\rangle=0`$ for $`i\ne j`$. After the echo $`r_i=\langle X_i\rangle\ge b`$ and
